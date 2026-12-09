@@ -61,4 +61,3 @@ I enjoy applying AI to real-world problems and exploring how GenAI and AI agents
 # 📬 Get in Touch
 - **Email:** shanzashakeel995@gmail.com  
 - **LinkedIn:** [https://www.linkedin.com/in/shanza-shakeel-4473832a8/]  
-- **Portfolio:** [https://github.com/Shanza-30/Portfolio]  
